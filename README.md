@@ -6,7 +6,7 @@ Home Assistant integrations and self-hosted tools, built to solve real problems 
 
 **Works with:** Python · JavaScript · TypeScript · Docker · Home Assistant · TrueNAS SCALE
 
-[Featured](#featured-projects) · [More projects](#more-projects) · [Forks and contributions](#maintained-forks) · [Home lab](#the-home-lab)
+[Featured](#featured-projects) · [More projects](#more-projects) · [Forks and contributions](#maintained-forks) · [Home lab](#the-home-lab) · [Wiki](https://github.com/sjfehlen/portfolio/wiki)
 
 ## Featured projects
 
@@ -69,6 +69,8 @@ Four castle-hall themes for Home Assistant, each with light and dark modes.
 | [Simple Wyze Vacuum](https://github.com/romedtino/simple-wyze-vac) | Faster polling while cleaning and stale-device cleanup, [merged](https://github.com/romedtino/simple-wyze-vac/pull/115) into the upcoming 2.0 release |
 
 ## The home lab
+
+For more detail, see the [home lab wiki page](https://github.com/sjfehlen/portfolio/wiki).
 
 ```mermaid
 flowchart LR
