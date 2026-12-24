@@ -27,8 +27,12 @@ self-hosted apps.
 | Project | What I added |
 |---------|--------------|
 | [Switch Manager](https://github.com/sjfehlen/Home-Assistant-Switch-Manager) | New button and cube blueprints and UI refinements on top of [macpit's project](https://github.com/macpit/Home-Assistant-Switch-Manager) |
-| [Simple Wyze Vacuum](https://github.com/sjfehlen/simple-wyze-vac) | Active polling, stale-device cleanup and login rate-limit fixes on top of [romedtino's project](https://github.com/romedtino/simple-wyze-vac) |
-| [Battery State Card](https://github.com/sjfehlen/battery-state-card) | A visual editor for [maxwroc's card](https://github.com/maxwroc/battery-state-card) |
+
+## Upstream contributions
+
+| Project | What I contributed |
+|---------|--------------------|
+| [Simple Wyze Vacuum](https://github.com/romedtino/simple-wyze-vac) | Faster polling while cleaning and stale-device cleanup, [merged](https://github.com/romedtino/simple-wyze-vac/pull/115) into the upcoming 2.0 release |
 
 ## The home lab
 
