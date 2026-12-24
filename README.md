@@ -1,26 +1,60 @@
 # Project Portfolio
 
-Things I've built around a self-hosted home lab, mostly Home Assistant integrations and small
-self-hosted apps.
+Home Assistant integrations and self-hosted tools, built to solve real problems in my own home lab.
 
-## Home Assistant
+**Focus:** smart home integration · self-hosting · infrastructure and backups · local control over cloud dependence
+
+**Works with:** Python · JavaScript · TypeScript · Docker · Home Assistant · TrueNAS SCALE
+
+[Featured](#featured-projects) · [More projects](#more-projects) · [Forks and contributions](#maintained-forks) · [Home lab](#the-home-lab)
+
+## Featured projects
+
+### [TrueNAS integration for Home Assistant](https://github.com/sjfehlen/Truenas-HA)
+
+Brings TrueNAS SCALE monitoring and management into Home Assistant. Builds on
+[@tomaae](https://github.com/tomaae)'s original integration.
+
+- Updated for the TrueNAS SCALE 25.10 API
+- Sidebar panel covering pools, datasets, disk health, apps and scheduled tasks
+- Surfaces problems such as failed jobs and failing disks in one place
+
+![TrueNAS panel overview](images/truenas.png)
+
+### [Comfort Pilot](https://github.com/sjfehlen/hass-comfort-pilot)
+
+Room-aware, learning control for an ordinary thermostat.
+
+- Averages the rooms you choose, weighted by time of day
+- Learns preferred temperatures from manual changes and "too hot / too cold" feedback
+- Presents the whole house as a single thermostat
+
+![Comfort Pilot panel](images/comfort-pilot.png)
+
+### [HearthCycle](https://github.com/sjfehlen/hearthcycle)
+
+A self-hosted menstrual cycle tracker, so health data stays on your own server. Originally forked
+from Ovumcy (AGPL-3.0).
+
+- API keys and a companion [Home Assistant integration](https://github.com/sjfehlen/hearthcycle-ha)
+- Sensors and a sidebar panel for cycle day, phase and predictions
+
+![HearthCycle calendar with sample data](images/hearthcycle.png)
+
+### [Great Hall Themes](https://github.com/sjfehlen/great-hall-ha-theme)
+
+Four castle-hall themes for Home Assistant, each with light and dark modes.
+
+![Great Hall theme, dark mode](images/great-hall.png)
+
+## More projects
 
 | Project | What it does |
 |---------|--------------|
-| [TrueNAS integration](https://github.com/sjfehlen/Truenas-HA) | Monitor and manage TrueNAS SCALE from Home Assistant, with a sidebar panel for storage, apps and tasks. Builds on [@tomaae](https://github.com/tomaae)'s original integration |
-| [Comfort Pilot](https://github.com/sjfehlen/hass-comfort-pilot) | Room-aware, learning control for an ordinary thermostat |
-| [Dishwasher Monitor](https://github.com/sjfehlen/hass-dishwasher-monitor) | Turns a smart plug's power reading into cycle phases, a countdown and unload reminders |
-| [LinknLink Local](https://github.com/sjfehlen/linknlink-local) | LAN-only control of an IR blaster, with no vendor cloud |
-| [Medication Tracker](https://github.com/sjfehlen/hass-medication_tracker) | Medication tracking, reminders and adherence, with a management panel |
-| [HearthCycle integration](https://github.com/sjfehlen/hearthcycle-ha) | Sensors and a sidebar panel for HearthCycle (below) |
-| [Great Hall Themes](https://github.com/sjfehlen/great-hall-ha-theme) | Four castle-hall dashboard themes, each with light and dark modes |
-
-## Apps and tools
-
-| Project | What it does |
-|---------|--------------|
-| [HearthCycle](https://github.com/sjfehlen/hearthcycle) | Self-hosted menstrual cycle tracker with a Home Assistant API. Originally forked from Ovumcy (AGPL-3.0) |
-| [Proton Drive TrueNAS CLI](https://github.com/sjfehlen/proton-drive-truenas-cli) | Container for scheduled one-way backups to Proton Drive, with a web page to manage jobs |
+| [Dishwasher Monitor](https://github.com/sjfehlen/hass-dishwasher-monitor) | Turns a smart plug's power reading into cycle phases, time remaining and unload reminders |
+| [LinknLink Local](https://github.com/sjfehlen/linknlink-local) | LAN-only control of an IR blaster through Home Assistant's native infrared platform |
+| [Medication Tracker](https://github.com/sjfehlen/hass-medication_tracker) | Medication schedules, reminders and dose history, with a web panel and calendar |
+| [Proton Drive TrueNAS CLI](https://github.com/sjfehlen/proton-drive-truenas-cli) | Scheduled, resumable one-way backups to Proton Drive, managed from a web page (v0) |
 
 ## Maintained forks
 
